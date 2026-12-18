@@ -6,7 +6,7 @@
 %define _missing_doc_files_terminate_build 0
 
 Name:           python3-proton-vpn-api-core
-Version:        5.2.5
+Version:        7.0.0
 Release:        100%{?dist}
 Summary:        Proton VPN Core API Library
 License:        GPL-3.0-or-later
